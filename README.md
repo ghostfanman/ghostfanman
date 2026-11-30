@@ -1,6 +1,6 @@
 ### Hi, I'm ghostfanman 👋
 
-I build small, practical open source tools: invoicing in the browser, a Linux scanner app with OCR, repository audits, Linux backups, an Android battery app and an experimental AI agent. Most projects are documented in German.
+I build small, practical open source tools: invoicing in the browser, a Linux scanner app with OCR, repository audits, Linux backups, an Android battery app, a tool to control an Android phone over USB and an experimental AI agent. Most projects are documented in German.
 
 #### Projects
 
@@ -12,6 +12,7 @@ I build small, practical open source tools: invoicing in the browser, a Linux sc
 | [**MicroPsi AIXI**](https://github.com/ghostfanman/micropsi-aixi) | Decision agent combining an AIXI approximation (MCTS, Bayesian world model) with the MicroPsi cognitive architecture (emotions, drives, episodic memory). Terminal only, no dependencies. | Python |
 | [**Katana Kronos**](https://github.com/ghostfanman/katana_sync) | Backup tool for Linux with a GUI on top of rsync: schedules, versioning, snapshot restore, SHA256 manifests. | Python, Tkinter |
 | [**Cartoon Akku**](https://github.com/ghostfanman/cartoon-akku) | Android app that turns your battery status into a cartoon: charging screen, widget, battery alerts. No internet permission, no tracking. [Download APK](https://github.com/ghostfanman/cartoon-akku/releases/latest) | Android |
+| [**Handy USB Termux**](https://github.com/ghostfanman/handy-usb-termux) | Controls an Android phone from a Linux PC over the USB cable: screen mirroring with scrcpy, keys, apps, file browser and Termux:API features (camera, microphone, location, SMS) via ADB and SSH. No root needed. | Python, Tkinter |
 
 #### Feedback
 
